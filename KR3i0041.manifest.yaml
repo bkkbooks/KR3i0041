@@ -23,8 +23,8 @@ assets:
   - {seq: 0, filename: KR3i0041_000.yaml, hash: 'sha256:5565a265879a3297798768494e635b10c9c42e21c84a2b9c8d212fbd855aeb61'}
   - {seq: 1, filename: KR3i0041_001.yaml, hash: 'sha256:b2912aade0f48877758827ba416505990ef0979c1209c0773b7418f74772b848'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3i0041_000.markers.yaml, hash: 'sha256:7330651654f6a04c86dec81ea82c97c0b6a15102f777fdca25cb81a44b8bce25'}
-  - {seq: 1, role: markers, filename: assets/KR3i0041_001.markers.yaml, hash: 'sha256:6f6b3a8fad6f51497cea59f4e052f8fe82eb90d61b2cb6bb90e0569fbd6fb7f6'}
+  - {seq: 0, role: markers, filename: assets/KR3i0041_000.markers.yaml, hash: 'sha256:99e13610cfb2d9629beaad68e18f55d79254a99b421217fb03937dd8c72c79c3'}
+  - {seq: 1, role: markers, filename: assets/KR3i0041_001.markers.yaml, hash: 'sha256:69e859b536fca0b8d375603bf536ca85a18aef076003b9f79f4061eee62f5179'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,7 +46,7 @@ table_of_contents:
   label: 筍譜
   type: section
   level: 1
-hash: sha256:f3bf5699373d0aae23b042e4e48cf7aeebb126287334793471ea5d65a4719749
+hash: sha256:df88aabdddb430975844806fd49bc2dc72c1fbdce6b4e76ac0c7eeb03ae3e751
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
